@@ -1,104 +1,104 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T05:15:16Z",
+  "updatedAt": "2026-12-11T06:42:16Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.4.0",
+  "latestAppVersion": "1.4.1",
   "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases",
-  "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译",
+  "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）",
   "platforms": {
     "macos": {
       "color": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "macos/ColorPageLocalizer.dylib",
         "sha256": "19a29e13db8c92451cea54f3624da927531a344d0e8a2474c9ae04399bb22233",
         "size": 295536,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "fairlight": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "macos/FairlightCompleteLocalizer.dylib",
         "sha256": "696ba4c2f6960a42187862b51c9107fc779a746ebd93efe33d4403dbc57d9fc7",
         "size": 381104,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "main-ui": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "macos/MainUiLocalizer.dylib",
         "sha256": "80e5bf4a97d4046298e8448685ada8455fc6df22aa593ae27728d1d8d1858101",
         "size": 756096,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "fusion": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "common/fusion-tools.zh_CN.qm",
-        "sha256": "8554b36093b02442a598f6d8ba753af9e83314f18e7626c7a9eb9e8c5bf3a898",
-        "size": 8035664,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "sha256": "e9247f21eea0ca6f23c2eb6bdfb8157498a84e82fe0ca74ecf9bd2f08c7f3e63",
+        "size": 8035670,
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "templates_bilingual": {
-        "version": "1.4.0",
-        "file": "common/Templates脏鱼汉化V2.27.drfx",
-        "sha256": "51316c99503d6e7ab0c4e9624dbdf502297136db1657c3517eba23874b4429b9",
-        "size": 31250912,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "version": "1.4.1",
+        "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
+        "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
+        "size": 31251588,
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "templates_zh": {
-        "version": "1.4.0",
-        "file": "common/Templates脏鱼汉化V2.28.drfx",
-        "sha256": "964f7a3401691596804d9c773c5c90f621649fd30592d864e860415b884bb411",
-        "size": 31140286,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "version": "1.4.1",
+        "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
+        "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
+        "size": 31140962,
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       }
     },
     "windows": {
       "proxy": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "windows/hid.dll",
         "sha256": "1a55af62e6b645ecf0a4e1cdecd406d448a92aaf9a75603a349f1c5d7aa82b6c",
         "size": 110592,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "color": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "windows/ColorPageLocalizer.dll",
         "sha256": "22a808a407202a45c4a3ee5caa685dd2d38973249613585e7f4e8df3c88631c9",
         "size": 111104,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "fairlight": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "windows/FairlightCompleteLocalizer.dll",
         "sha256": "b7007f7afd5cdbcbb740ccaecd5619960ad9c29f9b32615db0af587a552b5cf3",
         "size": 120320,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "main-ui": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "windows/MainUiLocalizer.dll",
         "sha256": "4cf2897922dace692a6fa2832f27f7922a3fc402d57cdf19853dee3e17ccfa31",
         "size": 383488,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "fusion": {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "file": "common/fusion-tools.zh_CN.qm",
         "sha256": "e9247f21eea0ca6f23c2eb6bdfb8157498a84e82fe0ca74ecf9bd2f08c7f3e63",
         "size": 8035670,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "templates_bilingual": {
-        "version": "1.4.0",
-        "file": "common/Templates脏鱼汉化V2.27.drfx",
-        "sha256": "51316c99503d6e7ab0c4e9624dbdf502297136db1657c3517eba23874b4429b9",
-        "size": 31250912,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "version": "1.4.1",
+        "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
+        "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
+        "size": 31251588,
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       },
       "templates_zh": {
-        "version": "1.4.0",
-        "file": "common/Templates脏鱼汉化V2.28.drfx",
-        "sha256": "964f7a3401691596804d9c773c5c90f621649fd30592d864e860415b884bb411",
-        "size": 31140286,
-        "notes": "v1.4.0 基线：432 条主界面词条 + Fusion 下拉框词典 + 音效库即时翻译"
+        "version": "1.4.1",
+        "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
+        "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
+        "size": 31140962,
+        "notes": "内置官方模板库升级至 V2.29（控件选项与标签补全，含中英文与纯中文双版）"
       }
     }
   }
