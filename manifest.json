@@ -1,104 +1,104 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:10:50Z",
+  "updatedAt": "2026-12-13T11:30:19Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.4.3",
+  "latestAppVersion": "1.4.4",
   "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases",
-  "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条",
+  "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译",
   "platforms": {
     "macos": {
       "color": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "macos/ColorPageLocalizer.dylib",
         "sha256": "19a29e13db8c92451cea54f3624da927531a344d0e8a2474c9ae04399bb22233",
         "size": 295536,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "fairlight": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "696ba4c2f6960a42187862b51c9107fc779a746ebd93efe33d4403dbc57d9fc7",
-        "size": 381104,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "sha256": "68847d0a5fbd08c000e487d2ce3f021f5e7096094531f3df08504c4e38ed4cf0",
+        "size": 382000,
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "main-ui": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "macos/MainUiLocalizer.dylib",
         "sha256": "cde9746c10b97e95a49de54fc1aa710c2807b72f263d8ee253741c96dc24d45a",
         "size": 756720,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "fusion": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "common/fusion-tools.zh_CN.qm",
         "sha256": "e9247f21eea0ca6f23c2eb6bdfb8157498a84e82fe0ca74ecf9bd2f08c7f3e63",
         "size": 8035670,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "templates_bilingual": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
         "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
         "size": 31251588,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "templates_zh": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
         "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
         "size": 31140962,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       }
     },
     "windows": {
       "proxy": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "windows/hid.dll",
-        "sha256": "bd5919d677d28b4e4477fe0577d1aff4002afbe4b0e153d9ac0c041248329cfc",
+        "sha256": "aca07a935be44965fd7bf4eedc1720022f52b362caed742c43552ece142ae668",
         "size": 110592,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "color": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "8301cba782c5819f873d05de192fac3ccda66124d0f31f58fb73fa5a2a741d8e",
+        "sha256": "2ab7af3f2e9a805a5e15997c64eabd24c3d66afd64c668d56c0d651118d51ff5",
         "size": 111104,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "fairlight": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "973b8a568623c90515358f019a6c0d03b310241bae9aa7985485d2e7aa4a8838",
-        "size": 120320,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "sha256": "55cddc2f819dbf5b41a9bd28c2432503f6621a59c6672eeaa9553819289dee4f",
+        "size": 122880,
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "main-ui": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "a278d4f1584e079d64b5db7298ca65b165e85ab52a4de35a113be224007ac00e",
+        "sha256": "56dbf1df0faa83982bd6eca6652b4be2697754e35cdd6809adadf21c792b5c6f",
         "size": 385536,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "fusion": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "common/fusion-tools.zh_CN.qm",
         "sha256": "e9247f21eea0ca6f23c2eb6bdfb8157498a84e82fe0ca74ecf9bd2f08c7f3e63",
         "size": 8035670,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "templates_bilingual": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
         "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
         "size": 31251588,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "templates_zh": {
-        "version": "1.4.3",
+        "version": "1.4.4",
         "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
         "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
         "size": 31140962,
-        "notes": "主界面兜底补丁更新：新增剪辑检查器「对白电平器」完整汉化并精简校对词典至 411 条"
+        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       }
     }
   }
