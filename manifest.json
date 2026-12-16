@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:28:24Z",
+  "updatedAt": "2026-12-16T16:31:16Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.6.1",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.1",
-  "notes": "v1.6.1：修复 Windows 非 C 盘/中文路径选择 Resolve.exe 与快捷方式自动探测问题；内置全套思源黑体（7 字重）。",
+  "latestAppVersion": "1.6.2",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.2",
+  "notes": "v1.6.2：Fusion 字体与字重下拉框防误翻保护、媒体池系统智能素材夹显示汉化（+55 条词条，总计 530 条）。",
   "platforms": {
     "macos": {
       "color": {
@@ -22,11 +22,11 @@
         "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题"
       },
       "main-ui": {
-        "version": "1.5.2",
+        "version": "1.6.2",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "fb9345b2a804a4ba8bb875acdbac20ed241326fe756868667f0ac99f62e0cf01",
-        "size": 779760,
-        "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题"
+        "sha256": "44fded13fc42d8eb6ea17f53fcc7d033ffc86659ff28a59a65176e8fa72b4361",
+        "size": 817424,
+        "notes": "v1.6.2：新增 Fusion 字体/字重下拉框防误翻保护 & 媒体池系统分类词条（总计 530 条）。"
       },
       "fusion": {
         "version": "1.4.4",
@@ -73,11 +73,11 @@
         "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "main-ui": {
-        "version": "1.4.4",
+        "version": "1.6.2",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "56dbf1df0faa83982bd6eca6652b4be2697754e35cdd6809adadf21c792b5c6f",
-        "size": 385536,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "c75cf208df96f2361d09798e67ba49121e082f520ad1d905e238436f2cbfbb89",
+        "size": 411136,
+        "notes": "v1.6.2：新增 Fusion 字体/字重下拉框防误翻保护 & 媒体池系统分类词条（总计 530 条）。"
       },
       "fusion": {
         "version": "1.4.4",
