@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:37:30Z",
+  "updatedAt": "2026-12-16T08:01:46Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.5.0",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.5.0",
-  "notes": "v1.5.0：双端全面解除过度阻断，任意达芬奇版本与任意残留环境均可直接覆盖安装",
+  "latestAppVersion": "1.5.1",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.5.1",
+  "notes": "v1.5.1：macOS 启动器升级为原生 Mach-O 可执行文件，根治新版 macOS 双击无反应问题",
   "platforms": {
     "macos": {
       "color": {
