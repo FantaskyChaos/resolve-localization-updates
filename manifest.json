@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:01:46Z",
+  "updatedAt": "2026-12-16T09:16:23Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.5.1",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.5.1",
-  "notes": "v1.5.1：macOS 启动器升级为原生 Mach-O 可执行文件，根治新版 macOS 双击无反应问题",
+  "latestAppVersion": "1.5.2",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.5.2",
+  "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题",
   "platforms": {
     "macos": {
       "color": {
-        "version": "1.4.4",
+        "version": "1.5.2",
         "file": "macos/ColorPageLocalizer.dylib",
-        "sha256": "19a29e13db8c92451cea54f3624da927531a344d0e8a2474c9ae04399bb22233",
-        "size": 295536,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "1bd5afcb767de0f2cdb9da9a4996d160dbcd788ab0c465b5a8a1bbc9088a9faa",
+        "size": 295440,
+        "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题"
       },
       "fairlight": {
-        "version": "1.4.4",
+        "version": "1.5.2",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "68847d0a5fbd08c000e487d2ce3f021f5e7096094531f3df08504c4e38ed4cf0",
-        "size": 382000,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "7de4df8142c6362bae946d8cd8564dcf208957cb08cab333c907b85673e76b82",
+        "size": 381328,
+        "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题"
       },
       "main-ui": {
-        "version": "1.4.13",
+        "version": "1.5.2",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "33fe0a119a4f60f3ee546d67b5f70b33fdd0efdd77e5168290d98e3137a2215e",
-        "size": 759680,
-        "notes": "v1.4.13：补齐最新一轮主界面漏译词条（+450 行词典与动态匹配规则），支持一键增量热更新"
+        "sha256": "fb9345b2a804a4ba8bb875acdbac20ed241326fe756868667f0ac99f62e0cf01",
+        "size": 779760,
+        "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题"
       },
       "fusion": {
         "version": "1.4.4",
