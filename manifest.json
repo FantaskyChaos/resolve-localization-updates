@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T05:57:59Z",
+  "updatedAt": "2026-12-16T06:09:14Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.4.13",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.4.13",
-  "notes": "v1.4.13：补齐最新一轮主界面漏译词条（+450 行词典与动态匹配规则），支持一键增量热更新",
+  "latestAppVersion": "1.4.14",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.4.14",
+  "notes": "v1.4.14：彻底修复 Apple Silicon (M1–M4) 双击打不开或误弹下载框问题，并包含最新一轮主界面 450+ 词条补齐",
   "platforms": {
     "macos": {
       "color": {
