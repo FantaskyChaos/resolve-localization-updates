@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:31:16Z",
+  "updatedAt": "2026-12-16T17:00:06Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.6.2",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.2",
-  "notes": "v1.6.2：Fusion 字体与字重下拉框防误翻保护、媒体池系统智能素材夹显示汉化（+55 条词条，总计 530 条）。",
+  "latestAppVersion": "1.6.3",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.3",
+  "notes": "v1.6.3：热更新防降级保护与多线路择优竞速，彻底避免命中旧 CDN 缓存。",
   "platforms": {
     "macos": {
       "color": {
