@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T04:55:24Z",
+  "updatedAt": "2026-12-16T05:57:59Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.4.12",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.4.12",
-  "notes": "v1.4.12：修复在线自动更新联网接口、支持达芬奇 19/20/21 与小版本升级覆盖安装、放开旧补丁自动接管、新增芯片架构防呆提示",
+  "latestAppVersion": "1.4.13",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.4.13",
+  "notes": "v1.4.13：补齐最新一轮主界面漏译词条（+450 行词典与动态匹配规则），支持一键增量热更新",
   "platforms": {
     "macos": {
       "color": {
@@ -22,11 +22,11 @@
         "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "main-ui": {
-        "version": "1.4.4",
+        "version": "1.4.13",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "cde9746c10b97e95a49de54fc1aa710c2807b72f263d8ee253741c96dc24d45a",
-        "size": 756720,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "33fe0a119a4f60f3ee546d67b5f70b33fdd0efdd77e5168290d98e3137a2215e",
+        "size": 759680,
+        "notes": "v1.4.13：补齐最新一轮主界面漏译词条（+450 行词典与动态匹配规则），支持一键增量热更新"
       },
       "fusion": {
         "version": "1.4.4",
