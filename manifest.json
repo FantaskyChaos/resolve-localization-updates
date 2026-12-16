@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:30:19Z",
+  "updatedAt": "2026-12-16T04:55:24Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.4.4",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases",
-  "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译",
+  "latestAppVersion": "1.4.12",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.4.12",
+  "notes": "v1.4.12：修复在线自动更新联网接口、支持达芬奇 19/20/21 与小版本升级覆盖安装、放开旧补丁自动接管、新增芯片架构防呆提示",
   "platforms": {
     "macos": {
       "color": {
