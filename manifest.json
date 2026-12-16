@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:33:30Z",
+  "updatedAt": "2026-12-16T10:10:35Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.5.3",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.5.3",
-  "notes": "v1.5.3：在线更新升级为 6 线路并发竞速，国内直连更稳更快，含全套播放性能优化",
+  "latestAppVersion": "1.6.0",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.0",
+  "notes": "v1.6.0：内置全套思源黑体（Source Han Sans CN，7 字重），安装「内置模板中文化」时自动一并安装，开箱即用不缺字；中国大陆多镜像竞速热更新。",
   "platforms": {
     "macos": {
       "color": {
