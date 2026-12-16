@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:00:06Z",
+  "updatedAt": "2026-12-16T17:19:31Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.6.3",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.3",
-  "notes": "v1.6.3：热更新防降级保护与多线路择优竞速，彻底避免命中旧 CDN 缓存。",
+  "latestAppVersion": "1.6.5",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.5",
+  "notes": "v1.6.5：更新 Fusion 词库（fusion-tools.zh_CN.qm）；总控新增国内一键加速下载新版、顶部版本号显示与左上角文字滚动。",
   "platforms": {
     "macos": {
       "color": {
@@ -29,11 +29,11 @@
         "notes": "v1.6.2：新增 Fusion 字体/字重下拉框防误翻保护 & 媒体池系统分类词条（总计 530 条）。"
       },
       "fusion": {
-        "version": "1.4.4",
+        "version": "1.6.5",
         "file": "common/fusion-tools.zh_CN.qm",
-        "sha256": "e9247f21eea0ca6f23c2eb6bdfb8157498a84e82fe0ca74ecf9bd2f08c7f3e63",
-        "size": 8035670,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "900980e32e689e282402cecff90101d0489da8474dc4f95535be16b5ce99f842",
+        "size": 8035666,
+        "notes": "v1.6.5：同步最新一轮 Fusion 页面工具与特效中文词条。"
       },
       "templates_bilingual": {
         "version": "1.4.4",
@@ -80,11 +80,11 @@
         "notes": "v1.6.2：新增 Fusion 字体/字重下拉框防误翻保护 & 媒体池系统分类词条（总计 530 条）。"
       },
       "fusion": {
-        "version": "1.4.4",
+        "version": "1.6.5",
         "file": "common/fusion-tools.zh_CN.qm",
-        "sha256": "e9247f21eea0ca6f23c2eb6bdfb8157498a84e82fe0ca74ecf9bd2f08c7f3e63",
-        "size": 8035670,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "900980e32e689e282402cecff90101d0489da8474dc4f95535be16b5ce99f842",
+        "size": 8035666,
+        "notes": "v1.6.5：同步最新一轮 Fusion 页面工具与特效中文词条。"
       },
       "templates_bilingual": {
         "version": "1.4.4",
