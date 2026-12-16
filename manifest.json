@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:16:23Z",
+  "updatedAt": "2026-12-16T09:33:30Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.5.2",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.5.2",
-  "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题",
+  "latestAppVersion": "1.5.3",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.5.3",
+  "notes": "v1.5.3：在线更新升级为 6 线路并发竞速，国内直连更稳更快，含全套播放性能优化",
   "platforms": {
     "macos": {
       "color": {
