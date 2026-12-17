@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:46:17Z",
+  "updatedAt": "2026-12-17T12:07:52Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.7.1",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.1",
-  "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 信号连接，根治达芬奇启动初始化特效库时 UiBinWidgetBinHeader 崩溃问题；含主界面 1016 条摸底汉化修复。",
+  "latestAppVersion": "1.7.4",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.4",
+  "notes": "v1.7.4 双端正式版：彻底修复 Fairlight 特效库启动闪退、主界面词条扩充至 1016 条、更新器改为实时源优先并强化防降级与精准勾选。",
   "platforms": {
     "macos": {
       "color": {
@@ -66,18 +66,18 @@
         "notes": "v1.7.0 极致性能版：移除全局 Paint 拦截改为局部 HDR 监听，缓存中文状态。"
       },
       "fairlight": {
-        "version": "1.7.0",
+        "version": "1.7.4",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "20ba0c77a863de68396bd721e3fd424d3a27ba031b64bdf47cae5bc67ddaeed4",
-        "size": 128512,
-        "notes": "v1.7.0 极致性能版：六合一事件分发、面板级懒扫描与私有偏移安全门禁。"
+        "sha256": "5a87c17c34f750fd7f81cb9475e2f8740915c0fe971ba0404d1ba9649c4677e0",
+        "size": 128000,
+        "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 连接改用局部视口节流监听，根治启动闪退并保留音频特效库中文翻译。"
       },
       "main-ui": {
-        "version": "1.7.1",
+        "version": "1.7.2",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "075fb72ea40c3b5cbbe353cf39e9aa15b7cfd81410726279d7b50a24e797ccf7",
-        "size": 413184,
-        "notes": "v1.7.1：新增「移除属性（Remove Attributes）」弹窗标题栏汉化（总计 581 条）。"
+        "sha256": "236390b5964ea2ec2ef108aae5c64bc5f479339b2cfe9d0bd3dbe02762217202",
+        "size": 451584,
+        "notes": "v1.7.2：整合本轮摸底修复，主界面词条扩充至 1016 条，新增检视器预设菜单、Fusion 节点流布局、像素宽高比与音频插件按钮汉化。"
       },
       "fusion": {
         "version": "1.6.5",
