@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:32:17Z",
+  "updatedAt": "2026-12-17T09:46:17Z",
   "minAppVersion": "1.4.0",
   "latestAppVersion": "1.7.1",
   "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.1",
-  "notes": "v1.7.3 紧急修复：解决 Fairlight 1.7.2 在达芬奇启动/切换特效库时偶发崩溃的问题（改为纯异步防重入调度），并整合主界面 1016 条摸底汉化修复。",
+  "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 信号连接，根治达芬奇启动初始化特效库时 UiBinWidgetBinHeader 崩溃问题；含主界面 1016 条摸底汉化修复。",
   "platforms": {
     "macos": {
       "color": {
@@ -15,11 +15,11 @@
         "notes": "v1.7.0 极致性能版：移除全局 Paint 拦截改为局部 HDR 监听，缓存中文状态。"
       },
       "fairlight": {
-        "version": "1.7.3",
+        "version": "1.7.4",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "3ae402d1cc15e5b9380614bd091e3b024d0b714e7d350fa442c9373af1f723a4",
-        "size": 412064,
-        "notes": "v1.7.3 紧急修复：Fairlight 特效库扫描改为纯异步防重入调度，彻底修复启动/重建分组时偶发崩溃问题。"
+        "sha256": "8feb00aae345401be935e838e6d3eb5585037095f7c2e23f132d7c7f23dffc26",
+        "size": 387184,
+        "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 连接改用局部视口节流监听，根治启动闪退并保留音频特效库中文翻译。"
       },
       "main-ui": {
         "version": "1.7.2",
