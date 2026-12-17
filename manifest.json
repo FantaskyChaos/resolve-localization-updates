@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:04:12Z",
+  "updatedAt": "2026-12-17T05:43:53Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.6.6",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.6",
-  "notes": "v1.6.6：修复 macOS 启动误报达芬奇运行中，顶部版本号随热更补丁动态跳转。",
+  "latestAppVersion": "1.7.0",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.7.0",
+  "notes": "v1.7.0 极致性能版：全局零 Paint 拦截、主界面 580 条词典二分查找、Fairlight 六合一分发与安全门禁。",
   "platforms": {
     "macos": {
       "color": {
-        "version": "1.5.2",
+        "version": "1.7.0",
         "file": "macos/ColorPageLocalizer.dylib",
-        "sha256": "1bd5afcb767de0f2cdb9da9a4996d160dbcd788ab0c465b5a8a1bbc9088a9faa",
-        "size": 295440,
-        "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题"
+        "sha256": "422dc24a54c6acbf0e88b178e71cedc82cb6add33e75e5b6fa63f7a8d4be4faa",
+        "size": 296608,
+        "notes": "v1.7.0 极致性能版：移除全局 Paint 拦截改为局部 HDR 监听，缓存中文状态。"
       },
       "fairlight": {
-        "version": "1.5.2",
+        "version": "1.7.0",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "7de4df8142c6362bae946d8cd8564dcf208957cb08cab333c907b85673e76b82",
-        "size": 381328,
-        "notes": "v1.5.2 重要性能优化：移除 500ms 全树轮询与 60fps Paint 拦截，彻底修复播放掉帧问题"
+        "sha256": "dcdbdfb2528efe594d2f62da800bf1a91711a38e596075a3001dc925f29c55d1",
+        "size": 384768,
+        "notes": "v1.7.0 极致性能版：六合一事件分发、面板级懒扫描与私有偏移安全门禁。"
       },
       "main-ui": {
-        "version": "1.6.2",
+        "version": "1.7.0",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "44fded13fc42d8eb6ea17f53fcc7d033ffc86659ff28a59a65176e8fa72b4361",
-        "size": 817424,
-        "notes": "v1.6.2：新增 Fusion 字体/字重下拉框防误翻保护 & 媒体池系统分类词条（总计 530 条）。"
+        "sha256": "7a66360efba4c9455e367ddc7ff1b3766416594650510b6b3c2f26b834dfa0fd",
+        "size": 821504,
+        "notes": "v1.7.0 极致性能版：移除全局 Paint 与 5 秒定时器、580 条词典纯字节二分查找（+50 新词条）。"
       },
       "fusion": {
         "version": "1.6.5",
@@ -59,25 +59,25 @@
         "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "color": {
-        "version": "1.4.4",
+        "version": "1.7.0",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "2ab7af3f2e9a805a5e15997c64eabd24c3d66afd64c668d56c0d651118d51ff5",
-        "size": 111104,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "a51360bb4940f3deb66da4dace98cec1a06724396bb2c53018e306c26281f1d8",
+        "size": 111616,
+        "notes": "v1.7.0 极致性能版：移除全局 Paint 拦截改为局部 HDR 监听，缓存中文状态。"
       },
       "fairlight": {
-        "version": "1.4.4",
+        "version": "1.7.0",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "55cddc2f819dbf5b41a9bd28c2432503f6621a59c6672eeaa9553819289dee4f",
-        "size": 122880,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "sha256": "20ba0c77a863de68396bd721e3fd424d3a27ba031b64bdf47cae5bc67ddaeed4",
+        "size": 128512,
+        "notes": "v1.7.0 极致性能版：六合一事件分发、面板级懒扫描与私有偏移安全门禁。"
       },
       "main-ui": {
-        "version": "1.6.2",
+        "version": "1.7.0",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "c75cf208df96f2361d09798e67ba49121e082f520ad1d905e238436f2cbfbb89",
-        "size": 411136,
-        "notes": "v1.6.2：新增 Fusion 字体/字重下拉框防误翻保护 & 媒体池系统分类词条（总计 530 条）。"
+        "sha256": "bbd4105edb1544e6d0ee9178af161b19c20a0632f93c04149783d0ad690b71ce",
+        "size": 413184,
+        "notes": "v1.7.0 极致性能版：移除全局 Paint 与 5 秒定时器、580 条词典纯字节二分查找（+50 新词条）。"
       },
       "fusion": {
         "version": "1.6.5",
