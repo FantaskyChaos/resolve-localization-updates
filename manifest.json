@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:19:31Z",
+  "updatedAt": "2026-12-17T03:04:12Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.6.5",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.5",
-  "notes": "v1.6.5：更新 Fusion 词库（fusion-tools.zh_CN.qm）；总控新增国内一键加速下载新版、顶部版本号显示与左上角文字滚动。",
+  "latestAppVersion": "1.6.6",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.6.6",
+  "notes": "v1.6.6：修复 macOS 启动误报达芬奇运行中，顶部版本号随热更补丁动态跳转。",
   "platforms": {
     "macos": {
       "color": {
