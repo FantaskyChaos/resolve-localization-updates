@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:07:24Z",
+  "updatedAt": "2026-12-17T08:17:43Z",
   "minAppVersion": "1.4.0",
   "latestAppVersion": "1.7.1",
   "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.1",
@@ -15,11 +15,11 @@
         "notes": "v1.7.0 极致性能版：移除全局 Paint 拦截改为局部 HDR 监听，缓存中文状态。"
       },
       "fairlight": {
-        "version": "1.7.0",
+        "version": "1.7.2",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "dcdbdfb2528efe594d2f62da800bf1a91711a38e596075a3001dc925f29c55d1",
-        "size": 384768,
-        "notes": "v1.7.0 极致性能版：六合一事件分发、面板级懒扫描与私有偏移安全门禁。"
+        "sha256": "d4b7a125aec1969ec3ad4d73511547a7f10a45ac0c2458eea85ad113a4dae73a",
+        "size": 385120,
+        "notes": "v1.7.2：修复 Fairlight 特效库音频特效名称翻译失效问题（保留零全局 Paint 性能优化）。"
       },
       "main-ui": {
         "version": "1.7.1",
