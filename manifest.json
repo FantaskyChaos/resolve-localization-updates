@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:43:53Z",
+  "updatedAt": "2026-12-17T08:07:24Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.7.0",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases/tag/v1.7.0",
-  "notes": "v1.7.0 极致性能版：全局零 Paint 拦截、主界面 580 条词典二分查找、Fairlight 六合一分发与安全门禁。",
+  "latestAppVersion": "1.7.1",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.1",
+  "notes": "v1.7.1：修复总控新版一键国内加速下载（切至公开分发仓直连）、修复达芬奇 19 签名清单 XML 容错，并补全「移除属性」弹窗标题栏汉化（581 条）。",
   "platforms": {
     "macos": {
       "color": {
@@ -22,11 +22,11 @@
         "notes": "v1.7.0 极致性能版：六合一事件分发、面板级懒扫描与私有偏移安全门禁。"
       },
       "main-ui": {
-        "version": "1.7.0",
+        "version": "1.7.1",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "7a66360efba4c9455e367ddc7ff1b3766416594650510b6b3c2f26b834dfa0fd",
+        "sha256": "1bce93fa808a503be63986ac8fac5a9e4be305119c025fcdbcb9fea0fe7e262b",
         "size": 821504,
-        "notes": "v1.7.0 极致性能版：移除全局 Paint 与 5 秒定时器、580 条词典纯字节二分查找（+50 新词条）。"
+        "notes": "v1.7.1：新增「移除属性（Remove Attributes）」弹窗标题栏汉化（总计 581 条）。"
       },
       "fusion": {
         "version": "1.6.5",
@@ -73,11 +73,11 @@
         "notes": "v1.7.0 极致性能版：六合一事件分发、面板级懒扫描与私有偏移安全门禁。"
       },
       "main-ui": {
-        "version": "1.7.0",
+        "version": "1.7.1",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "bbd4105edb1544e6d0ee9178af161b19c20a0632f93c04149783d0ad690b71ce",
+        "sha256": "075fb72ea40c3b5cbbe353cf39e9aa15b7cfd81410726279d7b50a24e797ccf7",
         "size": 413184,
-        "notes": "v1.7.0 极致性能版：移除全局 Paint 与 5 秒定时器、580 条词典纯字节二分查找（+50 新词条）。"
+        "notes": "v1.7.1：新增「移除属性（Remove Attributes）」弹窗标题栏汉化（总计 581 条）。"
       },
       "fusion": {
         "version": "1.6.5",
