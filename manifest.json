@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:07:52Z",
+  "updatedAt": "2026-12-19T11:32:52Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.7.4",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.4",
-  "notes": "v1.7.4 双端正式版：彻底修复 Fairlight 特效库启动闪退、主界面词条扩充至 1016 条、更新器改为实时源优先并强化防降级与精准勾选。",
+  "latestAppVersion": "1.7.5",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.5",
+  "notes": "v1.7.5 双端正式版：放行 Windows 本地目录联接（Junction/reparse point）搬家安装、兼容老浏览器弹窗定位，并新增主界面汉化词条。",
   "platforms": {
     "macos": {
       "color": {
@@ -22,11 +22,11 @@
         "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 连接改用局部视口节流监听，根治启动闪退并保留音频特效库中文翻译。"
       },
       "main-ui": {
-        "version": "1.7.2",
+        "version": "1.7.5",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "fe9d52329c4892ca42252e20856d0a58e8cc8d9211874f4f3a96db0253d212aa",
-        "size": 890928,
-        "notes": "v1.7.2：整合本轮摸底修复，主界面词条扩充至 1016 条，新增检视器预设菜单、Fusion 节点流布局、像素宽高比与音频插件按钮汉化。"
+        "sha256": "3dfd7aa70d6d4fd98c019be75c74e544846ead3b0aa1e03bb48f05dbceb07a98",
+        "size": 908064,
+        "notes": "v1.7.5：补充更新主界面汉化词条与上下文规则。"
       },
       "fusion": {
         "version": "1.6.5",
@@ -73,11 +73,11 @@
         "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 连接改用局部视口节流监听，根治启动闪退并保留音频特效库中文翻译。"
       },
       "main-ui": {
-        "version": "1.7.2",
+        "version": "1.7.5",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "236390b5964ea2ec2ef108aae5c64bc5f479339b2cfe9d0bd3dbe02762217202",
-        "size": 451584,
-        "notes": "v1.7.2：整合本轮摸底修复，主界面词条扩充至 1016 条，新增检视器预设菜单、Fusion 节点流布局、像素宽高比与音频插件按钮汉化。"
+        "sha256": "e8599b01c797281c6ed9b4d4cf4b88500608503b57badb40ef7d80406021d3a9",
+        "size": 455168,
+        "notes": "v1.7.5：补充更新主界面汉化词条与上下文规则。"
       },
       "fusion": {
         "version": "1.6.5",
