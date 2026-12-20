@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T11:32:52Z",
+  "updatedAt": "2026-12-20T08:12:42Z",
   "minAppVersion": "1.4.0",
   "latestAppVersion": "1.7.5",
   "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.5",
@@ -24,9 +24,9 @@
       "main-ui": {
         "version": "1.7.5",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "3dfd7aa70d6d4fd98c019be75c74e544846ead3b0aa1e03bb48f05dbceb07a98",
-        "size": 908064,
-        "notes": "v1.7.5：补充更新主界面汉化词条与上下文规则。"
+        "sha256": "5daccbe225b552a19e10bf6a217188563cede438a3ffd7e27306437bd39e6f93",
+        "size": 908320,
+        "notes": "v1.7.5：同步最新主界面汉化词条与上下文规则（对齐重打包 DMG）。"
       },
       "fusion": {
         "version": "1.6.5",
