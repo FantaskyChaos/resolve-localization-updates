@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T08:12:42Z",
+  "updatedAt": "2026-12-21T09:37:16Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.7.5",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.7.5",
-  "notes": "v1.7.5 双端正式版：放行 Windows 本地目录联接（Junction/reparse point）搬家安装、兼容老浏览器弹窗定位，并新增主界面汉化词条。",
+  "latestAppVersion": "1.8.0",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.8.0",
+  "notes": "v1.8.0 双端正式版：6 项深度性能优化、补齐神奇遮罩两处遗漏、保留所有外部插件、Windows Edge 禁用代理根治本地超时并新增免浏览器直装.bat。",
   "platforms": {
     "macos": {
       "color": {
-        "version": "1.7.0",
+        "version": "1.8.0",
         "file": "macos/ColorPageLocalizer.dylib",
-        "sha256": "422dc24a54c6acbf0e88b178e71cedc82cb6add33e75e5b6fa63f7a8d4be4faa",
-        "size": 296608,
-        "notes": "v1.7.0 极致性能版：移除全局 Paint 拦截改为局部 HDR 监听，缓存中文状态。"
+        "sha256": "5b95d8d0a204a1b569d5f50564cd995c63ef7a970e556e8c89609d778f0e5a76",
+        "size": 314160,
+        "notes": "v1.8.0：补齐 AI 神奇遮罩 2 遗漏（原位渲染神奇遮罩... / 整体轨道）。"
       },
       "fairlight": {
-        "version": "1.7.4",
+        "version": "1.8.0",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "8feb00aae345401be935e838e6d3eb5585037095f7c2e23f132d7c7f23dffc26",
-        "size": 387184,
-        "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 连接改用局部视口节流监听，根治启动闪退并保留音频特效库中文翻译。"
+        "sha256": "c349017c53232c77dc594c1086973232327d826d23d62c167e9f1195bd4d9784",
+        "size": 424656,
+        "notes": "v1.8.0：审计零开销、特效库无变化退避扫描、插件单次建索引与分发早筛（不含 QGraphicsScene::changed）。"
       },
       "main-ui": {
-        "version": "1.7.5",
+        "version": "1.8.0",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "5daccbe225b552a19e10bf6a217188563cede438a3ffd7e27306437bd39e6f93",
-        "size": 908320,
-        "notes": "v1.7.5：同步最新主界面汉化词条与上下文规则（对齐重打包 DMG）。"
+        "sha256": "c2546c6c1706f8a3e5b84d9bab7c1e0b2c3bf31b0f3b81e65e0f618145d92222",
+        "size": 889088,
+        "notes": "v1.8.0：Show 路径语言前置与文本早筛、重复延迟任务合并，保留全部 1016+ 词条。"
       },
       "fusion": {
         "version": "1.6.5",
@@ -59,25 +59,25 @@
         "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "color": {
-        "version": "1.7.0",
+        "version": "1.8.0",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "a51360bb4940f3deb66da4dace98cec1a06724396bb2c53018e306c26281f1d8",
-        "size": 111616,
-        "notes": "v1.7.0 极致性能版：移除全局 Paint 拦截改为局部 HDR 监听，缓存中文状态。"
+        "sha256": "366eb8f385e7ba55ea7359d696e70ca01da23123718a0ab36f7be344f420661c",
+        "size": 114176,
+        "notes": "v1.8.0：补齐 AI 神奇遮罩 2 遗漏（原位渲染神奇遮罩... / 整体轨道）。"
       },
       "fairlight": {
-        "version": "1.7.4",
+        "version": "1.8.0",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "5a87c17c34f750fd7f81cb9475e2f8740915c0fe971ba0404d1ba9649c4677e0",
-        "size": 128000,
-        "notes": "v1.7.4 彻底修复：移除 QGraphicsScene::changed 连接改用局部视口节流监听，根治启动闪退并保留音频特效库中文翻译。"
+        "sha256": "f11ba1cb5f424fedab701865439f014e75afc1deda3d1a35e7ba4098633c8d58",
+        "size": 144384,
+        "notes": "v1.8.0：审计零开销、特效库无变化退避扫描、插件单次建索引与分发早筛（不含 QGraphicsScene::changed）。"
       },
       "main-ui": {
-        "version": "1.7.5",
+        "version": "1.8.0",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "e8599b01c797281c6ed9b4d4cf4b88500608503b57badb40ef7d80406021d3a9",
-        "size": 455168,
-        "notes": "v1.7.5：补充更新主界面汉化词条与上下文规则。"
+        "sha256": "0190c8cf470dc20aea2ec8ac58f3e806731af84302bc88b10621219a95a3923b",
+        "size": 456704,
+        "notes": "v1.8.0：Show 路径语言前置与文本早筛、重复延迟任务合并，保留全部 1016+ 词条。"
       },
       "fusion": {
         "version": "1.6.5",
