@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:37:16Z",
+  "updatedAt": "2026-12-21T11:07:51Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.8.0",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.8.0",
-  "notes": "v1.8.0 双端正式版：6 项深度性能优化、补齐神奇遮罩两处遗漏、保留所有外部插件、Windows Edge 禁用代理根治本地超时并新增免浏览器直装.bat。",
+  "latestAppVersion": "1.8.1",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.8.1",
+  "notes": "v1.8.1 双端正式版：macOS 自动探测 App Store/自定义达芬奇路径、Windows Edge 独立隔离配置防代理超时与扩展遮挡弹窗、修复免浏览器直装脚本与空格路径提权。",
   "platforms": {
     "macos": {
       "color": {
