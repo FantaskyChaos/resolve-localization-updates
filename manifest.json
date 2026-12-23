@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T11:07:51Z",
+  "updatedAt": "2026-12-23T09:51:09Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.8.1",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.8.1",
-  "notes": "v1.8.1 双端正式版：macOS 自动探测 App Store/自定义达芬奇路径、Windows Edge 独立隔离配置防代理超时与扩展遮挡弹窗、修复免浏览器直装脚本与空格路径提权。",
+  "latestAppVersion": "1.8.2",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.8.2",
+  "notes": "v1.8.2 双端正式版：修复首次点击/切面板先显示英文再点才变中文的回归问题；补齐调色 AI 神奇遮罩 2（整体轨道 / 原位渲染神奇遮罩...）、检查器字幕（分析词语时间）、Fairlight 均衡器与动态预设（含默认*与侧链监听）、响度历史 4 项、重新链接媒体（无缺失片段）、特效库（用户预设）以及时间线设置（自定义 / 确定）等遗漏词条。",
   "platforms": {
     "macos": {
       "color": {
-        "version": "1.8.0",
+        "version": "1.8.2",
         "file": "macos/ColorPageLocalizer.dylib",
-        "sha256": "5b95d8d0a204a1b569d5f50564cd995c63ef7a970e556e8c89609d778f0e5a76",
-        "size": 314160,
-        "notes": "v1.8.0：补齐 AI 神奇遮罩 2 遗漏（原位渲染神奇遮罩... / 整体轨道）。"
+        "sha256": "f23ebd0e0622c0eeafe9c42dae05ff404fd3200e8856dd4cba7636f1038f494b",
+        "size": 338608,
+        "notes": "v1.8.2：补齐 AI 神奇遮罩 2 左侧「整体轨道」动态监听与菜单/进度条译文。"
       },
       "fairlight": {
-        "version": "1.8.0",
+        "version": "1.8.2",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "c349017c53232c77dc594c1086973232327d826d23d62c167e9f1195bd4d9784",
-        "size": 424656,
-        "notes": "v1.8.0：审计零开销、特效库无变化退避扫描、插件单次建索引与分发早筛（不含 QGraphicsScene::changed）。"
+        "sha256": "1c37b03665f7b46835dce3de2223e9ca896ac277bbe8f29b4b41c46c6d24093a",
+        "size": 426192,
+        "notes": "v1.8.2：修复特效库切分类首次英文问题，补齐均衡器与动态弹窗全部内置预设及「默认*」。"
       },
       "main-ui": {
-        "version": "1.8.0",
+        "version": "1.8.2",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "c2546c6c1706f8a3e5b84d9bab7c1e0b2c3bf31b0f3b81e65e0f618145d92222",
-        "size": 889088,
-        "notes": "v1.8.0：Show 路径语言前置与文本早筛、重复延迟任务合并，保留全部 1016+ 词条。"
+        "sha256": "e3993e8005b71184522eeb143cd9907eea0dc807a17fe9abc478ae110e024130",
+        "size": 940096,
+        "notes": "v1.8.2：修复检查器音频与交付分辨率首次英文问题；补齐字幕「分析词语时间」、动态「监听」、响度历史 4 项、重新链接媒体「无缺失片段」、特效库「用户预设」及时间线设置「自定义 / 确定」。"
       },
       "fusion": {
         "version": "1.6.5",
@@ -59,25 +59,25 @@
         "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
       },
       "color": {
-        "version": "1.8.0",
+        "version": "1.8.2",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "366eb8f385e7ba55ea7359d696e70ca01da23123718a0ab36f7be344f420661c",
-        "size": 114176,
-        "notes": "v1.8.0：补齐 AI 神奇遮罩 2 遗漏（原位渲染神奇遮罩... / 整体轨道）。"
+        "sha256": "65bf51e4bb7424bea813bb4cc73517ad910149d4c34539e04536d230c0c5e7d3",
+        "size": 125440,
+        "notes": "v1.8.2：补齐 AI 神奇遮罩 2 左侧「整体轨道」动态监听与菜单/进度条译文。"
       },
       "fairlight": {
-        "version": "1.8.0",
+        "version": "1.8.2",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "f11ba1cb5f424fedab701865439f014e75afc1deda3d1a35e7ba4098633c8d58",
-        "size": 144384,
-        "notes": "v1.8.0：审计零开销、特效库无变化退避扫描、插件单次建索引与分发早筛（不含 QGraphicsScene::changed）。"
+        "sha256": "341eac58a877fc2d4136ef48aee89def539bc30cbed849166b39eaaec0e733e9",
+        "size": 145408,
+        "notes": "v1.8.2：修复特效库切分类首次英文问题，补齐均衡器与动态弹窗全部内置预设及「默认*」。"
       },
       "main-ui": {
-        "version": "1.8.0",
+        "version": "1.8.2",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "0190c8cf470dc20aea2ec8ac58f3e806731af84302bc88b10621219a95a3923b",
-        "size": 456704,
-        "notes": "v1.8.0：Show 路径语言前置与文本早筛、重复延迟任务合并，保留全部 1016+ 词条。"
+        "sha256": "337ec1c3ef9a4ca84d58ec8eed2ea8269224868ad2bc79a666d91948d9758fd8",
+        "size": 462848,
+        "notes": "v1.8.2：修复检查器音频与交付分辨率首次英文问题；补齐字幕「分析词语时间」、动态「监听」、响度历史 4 项、重新链接媒体「无缺失片段」、特效库「用户预设」及时间线设置「自定义 / 确定」。"
       },
       "fusion": {
         "version": "1.6.5",
