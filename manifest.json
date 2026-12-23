@@ -1,104 +1,104 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T09:51:09Z",
+  "updatedAt": "2026-12-23T10:17:40Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.8.2",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases/tag/v1.8.2",
-  "notes": "v1.8.2 双端正式版：修复首次点击/切面板先显示英文再点才变中文的回归问题；补齐调色 AI 神奇遮罩 2（整体轨道 / 原位渲染神奇遮罩...）、检查器字幕（分析词语时间）、Fairlight 均衡器与动态预设（含默认*与侧链监听）、响度历史 4 项、重新链接媒体（无缺失片段）、特效库（用户预设）以及时间线设置（自定义 / 确定）等遗漏词条。",
+  "latestAppVersion": "1.8.3",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases",
+  "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化",
   "platforms": {
     "macos": {
       "color": {
-        "version": "1.8.2",
+        "version": "1.8.3",
         "file": "macos/ColorPageLocalizer.dylib",
         "sha256": "f23ebd0e0622c0eeafe9c42dae05ff404fd3200e8856dd4cba7636f1038f494b",
         "size": 338608,
-        "notes": "v1.8.2：补齐 AI 神奇遮罩 2 左侧「整体轨道」动态监听与菜单/进度条译文。"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "fairlight": {
-        "version": "1.8.2",
+        "version": "1.8.3",
         "file": "macos/FairlightCompleteLocalizer.dylib",
         "sha256": "1c37b03665f7b46835dce3de2223e9ca896ac277bbe8f29b4b41c46c6d24093a",
         "size": 426192,
-        "notes": "v1.8.2：修复特效库切分类首次英文问题，补齐均衡器与动态弹窗全部内置预设及「默认*」。"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "main-ui": {
-        "version": "1.8.2",
+        "version": "1.8.3",
         "file": "macos/MainUiLocalizer.dylib",
         "sha256": "e3993e8005b71184522eeb143cd9907eea0dc807a17fe9abc478ae110e024130",
         "size": 940096,
-        "notes": "v1.8.2：修复检查器音频与交付分辨率首次英文问题；补齐字幕「分析词语时间」、动态「监听」、响度历史 4 项、重新链接媒体「无缺失片段」、特效库「用户预设」及时间线设置「自定义 / 确定」。"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "fusion": {
-        "version": "1.6.5",
+        "version": "1.8.3",
         "file": "common/fusion-tools.zh_CN.qm",
         "sha256": "900980e32e689e282402cecff90101d0489da8474dc4f95535be16b5ce99f842",
         "size": 8035666,
-        "notes": "v1.6.5：同步最新一轮 Fusion 页面工具与特效中文词条。"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "templates_bilingual": {
-        "version": "1.4.4",
+        "version": "1.8.3",
         "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
         "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
         "size": 31251588,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "templates_zh": {
-        "version": "1.4.4",
+        "version": "1.8.3",
         "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
         "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
         "size": 31140962,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       }
     },
     "windows": {
       "proxy": {
-        "version": "1.4.4",
+        "version": "1.8.3",
         "file": "windows/hid.dll",
-        "sha256": "aca07a935be44965fd7bf4eedc1720022f52b362caed742c43552ece142ae668",
+        "sha256": "3c6a96d1fdb19bfb9a8684d5ccca08d3a32b6f410c07ac5b3be78bb04af404cb",
         "size": 110592,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "color": {
-        "version": "1.8.2",
+        "version": "1.8.3",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "65bf51e4bb7424bea813bb4cc73517ad910149d4c34539e04536d230c0c5e7d3",
+        "sha256": "3c581068d989423dd26a44a0ddf00b433c00714c68d37d89722080b9e885092e",
         "size": 125440,
-        "notes": "v1.8.2：补齐 AI 神奇遮罩 2 左侧「整体轨道」动态监听与菜单/进度条译文。"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "fairlight": {
-        "version": "1.8.2",
+        "version": "1.8.3",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "341eac58a877fc2d4136ef48aee89def539bc30cbed849166b39eaaec0e733e9",
+        "sha256": "56b3bd1b90e75bf786ddf2cf5a6be7d95c80117645ddb91d4e42f85c28de8150",
         "size": 145408,
-        "notes": "v1.8.2：修复特效库切分类首次英文问题，补齐均衡器与动态弹窗全部内置预设及「默认*」。"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "main-ui": {
-        "version": "1.8.2",
+        "version": "1.8.3",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "337ec1c3ef9a4ca84d58ec8eed2ea8269224868ad2bc79a666d91948d9758fd8",
-        "size": 462848,
-        "notes": "v1.8.2：修复检查器音频与交付分辨率首次英文问题；补齐字幕「分析词语时间」、动态「监听」、响度历史 4 项、重新链接媒体「无缺失片段」、特效库「用户预设」及时间线设置「自定义 / 确定」。"
+        "sha256": "64d3283125d4dff6372793346d8be411613f4bb51065a44bdf1735b5f3ed14e8",
+        "size": 475648,
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "fusion": {
-        "version": "1.6.5",
+        "version": "1.8.3",
         "file": "common/fusion-tools.zh_CN.qm",
         "sha256": "900980e32e689e282402cecff90101d0489da8474dc4f95535be16b5ce99f842",
         "size": 8035666,
-        "notes": "v1.6.5：同步最新一轮 Fusion 页面工具与特效中文词条。"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "templates_bilingual": {
-        "version": "1.4.4",
+        "version": "1.8.3",
         "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
         "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
         "size": 31251588,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "templates_zh": {
-        "version": "1.4.4",
+        "version": "1.8.3",
         "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
         "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
         "size": 31140962,
-        "notes": "Fairlight 补丁更新：增强音频插件预设下拉框显示同步，支持带 * 修改标记的预设名中文翻译"
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       }
     }
   }
