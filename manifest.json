@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:17:40Z",
+  "updatedAt": "2026-12-25T16:15:56Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.8.3",
-  "releasePage": "https://github.com/FantaskyChaos/resolve-full-localization/releases",
-  "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化",
+  "latestAppVersion": "1.8.4",
+  "latestPatchVersion": "1.8.4",
+  "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases",
+  "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步",
   "platforms": {
     "macos": {
       "color": {
@@ -22,11 +23,11 @@
         "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "main-ui": {
-        "version": "1.8.3",
+        "version": "1.8.4",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "e3993e8005b71184522eeb143cd9907eea0dc807a17fe9abc478ae110e024130",
-        "size": 940096,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+        "sha256": "c1dbc4c7ae844e19550000b1b02d5c05604050fcd10b8833d743f92fe977cf5c",
+        "size": 976448,
+        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
       },
       "fusion": {
         "version": "1.8.3",
@@ -52,53 +53,32 @@
     },
     "windows": {
       "proxy": {
-        "version": "1.8.3",
+        "version": "1.8.4",
         "file": "windows/hid.dll",
-        "sha256": "3c6a96d1fdb19bfb9a8684d5ccca08d3a32b6f410c07ac5b3be78bb04af404cb",
+        "sha256": "690da55d8858bd023eea375462bcc997afed84f051b214a2a48dcb0c3dad7219",
         "size": 110592,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
       },
       "color": {
-        "version": "1.8.3",
+        "version": "1.8.4",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "3c581068d989423dd26a44a0ddf00b433c00714c68d37d89722080b9e885092e",
+        "sha256": "b371f554fb8e15d80e62953282ccdfd0b727b1004c0c32efeb63ab5e1a7fe87a",
         "size": 125440,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
       },
       "fairlight": {
-        "version": "1.8.3",
+        "version": "1.8.4",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "56b3bd1b90e75bf786ddf2cf5a6be7d95c80117645ddb91d4e42f85c28de8150",
+        "sha256": "3ee210b914d1c299dbb7034cf0c7c82ee3b62ba0e1efb3428991461b2a8ea02b",
         "size": 145408,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
       },
       "main-ui": {
-        "version": "1.8.3",
+        "version": "1.8.4",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "64d3283125d4dff6372793346d8be411613f4bb51065a44bdf1735b5f3ed14e8",
-        "size": 475648,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
-      },
-      "fusion": {
-        "version": "1.8.3",
-        "file": "common/fusion-tools.zh_CN.qm",
-        "sha256": "900980e32e689e282402cecff90101d0489da8474dc4f95535be16b5ce99f842",
-        "size": 8035666,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
-      },
-      "templates_bilingual": {
-        "version": "1.8.3",
-        "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
-        "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
-        "size": 31251588,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
-      },
-      "templates_zh": {
-        "version": "1.8.3",
-        "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
-        "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
-        "size": 31140962,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+        "sha256": "536c24eccf16958de97634075fc3414f02f11886321e36a314446e54c3050725",
+        "size": 496128,
+        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
       }
     }
   }
