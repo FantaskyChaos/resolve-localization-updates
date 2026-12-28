@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T16:15:56Z",
+  "updatedAt": "2026-12-28T15:07:53Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.8.4",
-  "latestPatchVersion": "1.8.4",
+  "latestAppVersion": "1.9.0",
+  "latestPatchVersion": "1.9.0",
   "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases",
-  "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步",
+  "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条",
   "platforms": {
     "macos": {
       "color": {
@@ -23,11 +23,11 @@
         "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "main-ui": {
-        "version": "1.8.4",
+        "version": "1.9.0",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "c1dbc4c7ae844e19550000b1b02d5c05604050fcd10b8833d743f92fe977cf5c",
-        "size": 976448,
-        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
+        "sha256": "618e67822be70d469f0f74b7a2ddaef43884655a44ed8c894c12ddef2e184a02",
+        "size": 1010016,
+        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
       },
       "fusion": {
         "version": "1.8.3",
@@ -53,32 +53,32 @@
     },
     "windows": {
       "proxy": {
-        "version": "1.8.4",
+        "version": "1.9.0",
         "file": "windows/hid.dll",
-        "sha256": "690da55d8858bd023eea375462bcc997afed84f051b214a2a48dcb0c3dad7219",
+        "sha256": "8aba7e0d30f9763612048a7e75d7cffd637be18ff153e850803d53747ce8c1ff",
         "size": 110592,
-        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
+        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
       },
       "color": {
-        "version": "1.8.4",
+        "version": "1.9.0",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "b371f554fb8e15d80e62953282ccdfd0b727b1004c0c32efeb63ab5e1a7fe87a",
+        "sha256": "d8cf22f7f408afd0b81b7f2ae5375264e82fc88ea42444b60f5f32f0ea1e5590",
         "size": 125440,
-        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
+        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
       },
       "fairlight": {
-        "version": "1.8.4",
+        "version": "1.9.0",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "3ee210b914d1c299dbb7034cf0c7c82ee3b62ba0e1efb3428991461b2a8ea02b",
+        "sha256": "60840cb80f706d64d0b69d6700823de57c5b9caa32e3b64cb53274babe3d69bc",
         "size": 145408,
-        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
+        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
       },
       "main-ui": {
-        "version": "1.8.4",
+        "version": "1.9.0",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "536c24eccf16958de97634075fc3414f02f11886321e36a314446e54c3050725",
-        "size": 496128,
-        "notes": "补齐键盘自定义页面、检查器源外观/源翻转及 Photo 页面汉化，修复安装包版本同步"
+        "sha256": "002643ee119828b2a988f8c2c0d17f5fc5759ea7b0a85443bb039cc9697b81d3",
+        "size": 512000,
+        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
       }
     }
   }
