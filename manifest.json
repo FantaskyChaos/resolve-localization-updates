@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:07:53Z",
+  "updatedAt": "2026-12-31T07:26:58Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.9.0",
-  "latestPatchVersion": "1.9.0",
+  "latestAppVersion": "1.9.1",
+  "latestPatchVersion": "1.9.1",
   "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases",
-  "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条",
+  "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装",
   "platforms": {
     "macos": {
       "color": {
@@ -16,18 +16,18 @@
         "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       },
       "fairlight": {
-        "version": "1.8.3",
+        "version": "1.9.1",
         "file": "macos/FairlightCompleteLocalizer.dylib",
-        "sha256": "1c37b03665f7b46835dce3de2223e9ca896ac277bbe8f29b4b41c46c6d24093a",
-        "size": 426192,
-        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+        "sha256": "6462d9721eec3de95bbea6225b4fc6420bfa7068f73dd1d18d77d39e3fe32886",
+        "size": 426848,
+        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       },
       "main-ui": {
-        "version": "1.9.0",
+        "version": "1.9.1",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "618e67822be70d469f0f74b7a2ddaef43884655a44ed8c894c12ddef2e184a02",
-        "size": 1010016,
-        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
+        "sha256": "22e82c80f1a712206a1e1b5b1448d629eb94476fc1ea4104875b35de694a7f25",
+        "size": 1043680,
+        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       },
       "fusion": {
         "version": "1.8.3",
@@ -53,32 +53,32 @@
     },
     "windows": {
       "proxy": {
-        "version": "1.9.0",
+        "version": "1.9.1",
         "file": "windows/hid.dll",
-        "sha256": "8aba7e0d30f9763612048a7e75d7cffd637be18ff153e850803d53747ce8c1ff",
+        "sha256": "a5e8d63306c49f52fa00d078691f2ebb680e76885d1763f9f9130d584bac34ac",
         "size": 110592,
-        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
+        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       },
       "color": {
-        "version": "1.9.0",
+        "version": "1.9.1",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "d8cf22f7f408afd0b81b7f2ae5375264e82fc88ea42444b60f5f32f0ea1e5590",
+        "sha256": "0eb8ba40333e8d67d6d64c104b6774403935ed6ba8e2c4e9a7657a9ec6dcafb9",
         "size": 125440,
-        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
+        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       },
       "fairlight": {
-        "version": "1.9.0",
+        "version": "1.9.1",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "60840cb80f706d64d0b69d6700823de57c5b9caa32e3b64cb53274babe3d69bc",
-        "size": 145408,
-        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
+        "sha256": "17ca218b8c636373503a0ca02fb89f5494df085f935636af1675f0b8aa2b1af1",
+        "size": 153088,
+        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       },
       "main-ui": {
-        "version": "1.9.0",
+        "version": "1.9.1",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "002643ee119828b2a988f8c2c0d17f5fc5759ea7b0a85443bb039cc9697b81d3",
-        "size": 512000,
-        "notes": "新增一键关闭达芬奇功能；补齐媒体池 Audio Transcription、偏好设置、下载管理器、键盘自定义及照片页面遗漏词条"
+        "sha256": "a61259315fea21713f652eca8ca478d23239a29cb12df16695fcef0d89baf25b",
+        "size": 527872,
+        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       }
     }
   }
