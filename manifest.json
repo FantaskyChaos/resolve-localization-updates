@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:26:58Z",
+  "updatedAt": "2026-12-31T08:06:40Z",
   "minAppVersion": "1.4.0",
   "latestAppVersion": "1.9.1",
-  "latestPatchVersion": "1.9.1",
+  "latestPatchVersion": "1.9.2",
   "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases",
-  "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装",
+  "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化",
   "platforms": {
     "macos": {
       "color": {
@@ -23,11 +23,11 @@
         "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       },
       "main-ui": {
-        "version": "1.9.1",
+        "version": "1.9.2",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "22e82c80f1a712206a1e1b5b1448d629eb94476fc1ea4104875b35de694a7f25",
-        "size": 1043680,
-        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
+        "sha256": "ca6d615fc5c30ac1ea69a5a849aab0d7f2038a6d7d1a9c3986cf88b34ded5f67",
+        "size": 1060096,
+        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
       },
       "fusion": {
         "version": "1.8.3",
@@ -53,32 +53,32 @@
     },
     "windows": {
       "proxy": {
-        "version": "1.9.1",
+        "version": "1.9.2",
         "file": "windows/hid.dll",
-        "sha256": "a5e8d63306c49f52fa00d078691f2ebb680e76885d1763f9f9130d584bac34ac",
+        "sha256": "736757af0fc35d8f2219356c54940d8dd059b3088d622fe2fec5023e1244d96d",
         "size": 110592,
-        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
+        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
       },
       "color": {
-        "version": "1.9.1",
+        "version": "1.9.2",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "0eb8ba40333e8d67d6d64c104b6774403935ed6ba8e2c4e9a7657a9ec6dcafb9",
+        "sha256": "e6614a994214c1b1bbeb0dd6a600f762b0a77a42ab90eff33d6d6f1fc9a2ddc8",
         "size": 125440,
-        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
+        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
       },
       "fairlight": {
-        "version": "1.9.1",
+        "version": "1.9.2",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "17ca218b8c636373503a0ca02fb89f5494df085f935636af1675f0b8aa2b1af1",
+        "sha256": "4ac3b65d381353fb549672a8eb0cf6bee54aa00101b84fb7afe851a6ff89edba",
         "size": 153088,
-        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
+        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
       },
       "main-ui": {
-        "version": "1.9.1",
+        "version": "1.9.2",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "a61259315fea21713f652eca8ca478d23239a29cb12df16695fcef0d89baf25b",
-        "size": 527872,
-        "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
+        "sha256": "35082b0b98c0fbe26a7fc6b9c2ea84fe9cd1118f0fd933db2bba890ee85c5963",
+        "size": 535552,
+        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
       }
     }
   }
