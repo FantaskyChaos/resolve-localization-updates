@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:06:40Z",
+  "updatedAt": "2027-01-02T04:33:55Z",
   "minAppVersion": "1.4.0",
-  "latestAppVersion": "1.9.1",
-  "latestPatchVersion": "1.9.2",
+  "latestAppVersion": "1.9.3",
+  "latestPatchVersion": "1.9.3",
   "releasePage": "https://github.com/FantaskyChaos/resolve-localization-updates/releases",
-  "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化",
+  "notes": "Fusion 右键菜单、子菜单、面板标签与 Fit 缩放选项补齐汉化。新版总控按模块提示待更新项，首次自动勾选未安装或有更新的模块，并保留手动选择。",
   "platforms": {
     "macos": {
       "color": {
@@ -23,11 +23,11 @@
         "notes": "补齐 AI面部重塑器/PanoMap 等 15 个 ResolveFX 插件、关键帧托盘、音频表 Control Room、移除属性标题、音频插件预设管理器及 AI 对白电平器独立弹窗汉化；新增 macOS 原生文件对话框中文化与达芬奇升级后自动引导重装"
       },
       "main-ui": {
-        "version": "1.9.2",
+        "version": "1.9.3",
         "file": "macos/MainUiLocalizer.dylib",
-        "sha256": "ca6d615fc5c30ac1ea69a5a849aab0d7f2038a6d7d1a9c3986cf88b34ded5f67",
-        "size": 1060096,
-        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
+        "sha256": "6e5f40537ae550ab3d8cfe24f0c987dbe61e3f7ddc37adf90ebcd4f7584bb912",
+        "size": 1112960,
+        "notes": "Fusion 右键菜单、子菜单、面板标签与 Fit 缩放选项补齐汉化。新版总控按模块提示待更新项，首次自动勾选未安装或有更新的模块，并保留手动选择。"
       },
       "fusion": {
         "version": "1.8.3",
@@ -53,32 +53,53 @@
     },
     "windows": {
       "proxy": {
-        "version": "1.9.2",
+        "version": "1.9.3",
         "file": "windows/hid.dll",
-        "sha256": "736757af0fc35d8f2219356c54940d8dd059b3088d622fe2fec5023e1244d96d",
+        "sha256": "160e76b2fa99fda7f4e76da1cbb9cc3de25117302e15c8ea36943e8c41a5ae1c",
         "size": 110592,
-        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
+        "notes": "Fusion 右键菜单、子菜单、面板标签与 Fit 缩放选项补齐汉化。新版总控按模块提示待更新项，首次自动勾选未安装或有更新的模块，并保留手动选择。"
       },
       "color": {
-        "version": "1.9.2",
+        "version": "1.9.3",
         "file": "windows/ColorPageLocalizer.dll",
-        "sha256": "e6614a994214c1b1bbeb0dd6a600f762b0a77a42ab90eff33d6d6f1fc9a2ddc8",
+        "sha256": "b87604d68447c8a313e3f3d38de6f5bcbeeea54d172d374030019198e05b3734",
         "size": 125440,
-        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
+        "notes": "Fusion 右键菜单、子菜单、面板标签与 Fit 缩放选项补齐汉化。新版总控按模块提示待更新项，首次自动勾选未安装或有更新的模块，并保留手动选择。"
       },
       "fairlight": {
-        "version": "1.9.2",
+        "version": "1.9.3",
         "file": "windows/FairlightCompleteLocalizer.dll",
-        "sha256": "4ac3b65d381353fb549672a8eb0cf6bee54aa00101b84fb7afe851a6ff89edba",
+        "sha256": "cce32d75c65ef16f46290300170f5ccdd18c3b79081b12b595773520caf63b82",
         "size": 153088,
-        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
+        "notes": "Fusion 右键菜单、子菜单、面板标签与 Fit 缩放选项补齐汉化。新版总控按模块提示待更新项，首次自动勾选未安装或有更新的模块，并保留手动选择。"
       },
       "main-ui": {
-        "version": "1.9.2",
+        "version": "1.9.3",
         "file": "windows/MainUiLocalizer.dll",
-        "sha256": "35082b0b98c0fbe26a7fc6b9c2ea84fe9cd1118f0fd933db2bba890ee85c5963",
-        "size": 535552,
-        "notes": "补齐照片页面真实上下文（筛选器、创建相册、添加照片、拖拽提示、排序与筛选菜单、检查器空状态、联机拍摄）及交付页照片导出整套选项（Export/整个相册/所选照片/位深/长短边等）共 86 条汉化"
+        "sha256": "d90b83a4fc885bc503a27b8c736f5971ae6a3bfba9ff09152bdc5e52ed20b91b",
+        "size": 567808,
+        "notes": "Fusion 右键菜单、子菜单、面板标签与 Fit 缩放选项补齐汉化。新版总控按模块提示待更新项，首次自动勾选未安装或有更新的模块，并保留手动选择。"
+      },
+      "fusion": {
+        "version": "1.8.3",
+        "file": "common/fusion-tools.zh_CN.qm",
+        "sha256": "900980e32e689e282402cecff90101d0489da8474dc4f95535be16b5ce99f842",
+        "size": 8035666,
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+      },
+      "templates_bilingual": {
+        "version": "1.8.3",
+        "file": "common/Templates脏鱼汉化V2.29-中英文.drfx",
+        "sha256": "6d27ecd366c748091226b4426e4e2fd4014cc521c5cf566f0cba844d63f68b5a",
+        "size": 31251588,
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
+      },
+      "templates_zh": {
+        "version": "1.8.3",
+        "file": "common/Templates脏鱼汉化V2.29-纯中文.drfx",
+        "sha256": "69e52510bad65a28bfcc364bb963de052ae15c29eae091b9a79a54eee2aafcfd",
+        "size": 31140962,
+        "notes": "v1.8.3：补齐主界面(main-ui)转录及同类 AI 进度弹窗、剩余时间、媒体池 AI 分析下拉菜单与智能搜索菜单汉化"
       }
     }
   }
